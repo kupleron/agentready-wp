@@ -1,0 +1,62 @@
+{
+  "name": "kupleron/agentready-wp",
+  "description": "Serve Markdown via HTTP content negotiation with proper Vary headers, cached llms.txt, WooCommerce product Markdown, and optional API discovery for WordPress.",
+  "type": "wordpress-plugin",
+  "license": "GPL-2.0-or-later",
+  "homepage": "https://github.com/kupleron/agentready-wp",
+  "authors": [
+    {
+      "name": "Khalid Souhal",
+      "email": "khalid@souh.al",
+      "homepage": "https://souh.al"
+    }
+  ],
+  "support": {
+    "issues": "https://github.com/kupleron/agentready-wp/issues",
+    "source": "https://github.com/kupleron/agentready-wp"
+  },
+  "keywords": [
+    "wordpress",
+    "woocommerce",
+    "markdown",
+    "llms.txt",
+    "content-negotiation",
+    "ai",
+    "seo"
+  ],
+  "require": {
+    "php": ">=8.2",
+    "ext-dom": "*",
+    "ext-json": "*",
+    "ext-libxml": "*"
+  },
+  "require-dev": {
+    "phpunit/phpunit": "^11.5",
+    "phpstan/phpstan": "^2.1",
+    "szepeviktor/phpstan-wordpress": "^2.0",
+    "php-stubs/woocommerce-stubs": "^9.0",
+    "php-stubs/wp-cli-stubs": "^2.11"
+  },
+  "autoload": {
+    "psr-4": {
+      "AgentReady\\WP\\": "src/"
+    }
+  },
+  "autoload-dev": {
+    "psr-4": {
+      "AgentReady\\WP\\Tests\\": "tests/"
+    }
+  },
+  "scripts": {
+    "test": "phpunit",
+    "analyse": "phpstan analyse --memory-limit=1G",
+    "check": [
+      "@analyse",
+      "@test"
+    ]
+  },
+  "config": {
+    "sort-packages": true,
+    "allow-plugins": {}
+  }
+}

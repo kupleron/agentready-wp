@@ -1,0 +1,8 @@
+/vendor/
+/dist/
+/.env
+/.env.*
+/.phpunit.cache/
+*.zip
+.DS_Store
+Thumbs.db
